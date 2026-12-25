@@ -154,15 +154,25 @@ document.getElementById('pw-input').addEventListener('keydown',function(e){
       </a>
       <a class="nav-item" href="#meet-7" onclick="jump('meet-7',this)">
         <div class="nav-dot pending"></div>
+        <div class="nav-time">13:00</div>
+        <div class="nav-name">高久知丸</div>
+      </a>
+      <a class="nav-item" href="#meet-8" onclick="jump('meet-8',this)">
+        <div class="nav-dot pending"></div>
+        <div class="nav-time">13:30</div>
+        <div class="nav-name">トレーディング本多</div>
+      </a>
+      <a class="nav-item" href="#meet-9" onclick="jump('meet-9',this)">
+        <div class="nav-dot pending"></div>
         <div class="nav-time">14:30</div>
         <div class="nav-name">前田数馬</div>
       </a>
-      <a class="nav-item" href="#meet-8" onclick="jump('meet-8',this)">
+      <a class="nav-item" href="#meet-10" onclick="jump('meet-10',this)">
         <div class="nav-dot pending"></div>
         <div class="nav-time">17:00</div>
         <div class="nav-name">株式会社JPR 小泉智則さん｜17時打ち合わせ・東京アメリカンクラブ（終了は仮）</div>
       </a>
-      <a class="nav-item" href="#meet-9" onclick="jump('meet-9',this)">
+      <a class="nav-item" href="#meet-11" onclick="jump('meet-11',this)">
         <div class="nav-dot pending"></div>
         <div class="nav-time">21:30</div>
         <div class="nav-name">💻藤田美佳さん</div>
@@ -176,9 +186,9 @@ document.getElementById('pw-input').addEventListener('keydown',function(e){
         <p>本日のZoom面談スケジュール</p>
       </div>
       <div class="day-stats">
-        <div class="stat"><div class="stat-num">9</div><div class="stat-label">Zoom面談</div></div>
+        <div class="stat"><div class="stat-num">11</div><div class="stat-label">Zoom面談</div></div>
         <div class="stat"><div class="stat-num" style="color:#34a853">0</div><div class="stat-label">議事録あり</div></div>
-        <div class="stat"><div class="stat-num" style="color:#888">9</div><div class="stat-label">録音待ち</div></div>
+        <div class="stat"><div class="stat-num" style="color:#888">11</div><div class="stat-label">録音待ち</div></div>
       </div>
     </div>
     
@@ -340,7 +350,59 @@ document.getElementById('pw-input').addEventListener('keydown',function(e){
     </div>
     <div class="card" id="meet-7">
       <div class="card-top">
-        <div class="card-avatar" style="background:linear-gradient(135deg,#5c6bc0,#7e57c2)">前</div>
+        <div class="card-avatar" style="background:linear-gradient(135deg,#5c6bc0,#7e57c2)">高</div>
+        <div class="card-main">
+          <div class="card-meta">
+            <span class="card-time-badge">13:00 〜 13:30</span>
+            <span class="status-badge pending">
+              録音待ち
+            </span>
+          </div>
+          <div class="card-title">高久知丸</div>
+          <div class="card-company">takakuconsul@gmail.com</div>
+          <div class="card-purpose">クライアントさんに、子会社を次々に立ち上げ、スケールし、最終的にはそれを本体のホールディング化する仕組みをご提案したいです。しかし子会社をスケールするノウハウがありません。</div>
+        </div>
+        <div class="card-actions">
+          <a class="btn-zoom" href="https://us06web.zoom.us/j/89925299643?pwd=psqAlZtLUfw0ZU0qYZyotaOjxXEVba.1" target="_blank">▶ Zoom参加</a>
+          <a class="btn-gijiroku-pending">📋 面談後に議事録生成</a>
+          
+          
+        </div>
+      </div>
+      <div class="card-footer">
+        <span class="attendee-chip"><span class="dot ok"></span>t.nambara.autotrading ✓</span><span class="attendee-chip"><span class="dot ok"></span>高久知丸 ✓</span>
+        <span class="zoom-id-text">ID: 899 2529 9643 ／ PW: 533034</span>
+      </div>
+    </div>
+    <div class="card" id="meet-8">
+      <div class="card-top">
+        <div class="card-avatar" style="background:linear-gradient(135deg,#2e7d32,#388e3c)">ト</div>
+        <div class="card-main">
+          <div class="card-meta">
+            <span class="card-time-badge">13:30 〜 14:00</span>
+            <span class="status-badge pending">
+              録音待ち
+            </span>
+          </div>
+          <div class="card-title">トレーディング本多</div>
+          <div class="card-company">tradhd1@gmail.com</div>
+          <div class="card-purpose">ヘスタM Aの件</div>
+        </div>
+        <div class="card-actions">
+          <a class="btn-zoom" href="https://us06web.zoom.us/j/84236188457?pwd=bZ1KwL59oHbGHmavj09XcU9Il8wwfX.1" target="_blank">▶ Zoom参加</a>
+          <a class="btn-gijiroku-pending">📋 面談後に議事録生成</a>
+          
+          
+        </div>
+      </div>
+      <div class="card-footer">
+        <span class="attendee-chip"><span class="dot ok"></span>t.nambara.autotrading ✓</span><span class="attendee-chip"><span class="dot ng"></span>トレーディング本多 </span>
+        <span class="zoom-id-text">ID: 842 3618 8457 ／ PW: 132193</span>
+      </div>
+    </div>
+    <div class="card" id="meet-9">
+      <div class="card-top">
+        <div class="card-avatar" style="background:linear-gradient(135deg,#1a73e8,#4285f4)">前</div>
         <div class="card-main">
           <div class="card-meta">
             <span class="card-time-badge">14:30 〜 15:00</span>
@@ -364,9 +426,9 @@ document.getElementById('pw-input').addEventListener('keydown',function(e){
         <span class="zoom-id-text">ID: 847 0434 5313 ／ PW: 378425</span>
       </div>
     </div>
-    <div class="card" id="meet-8">
+    <div class="card" id="meet-10">
       <div class="card-top">
-        <div class="card-avatar" style="background:linear-gradient(135deg,#2e7d32,#388e3c)">株</div>
+        <div class="card-avatar" style="background:linear-gradient(135deg,#ea4335,#ff6d00)">株</div>
         <div class="card-main">
           <div class="card-meta">
             <span class="card-time-badge">17:00 〜 18:00</span>
@@ -390,9 +452,9 @@ document.getElementById('pw-input').addEventListener('keydown',function(e){
         <span class="zoom-id-text"></span>
       </div>
     </div>
-    <div class="card" id="meet-9">
+    <div class="card" id="meet-11">
       <div class="card-top">
-        <div class="card-avatar" style="background:linear-gradient(135deg,#1a73e8,#4285f4)">💻</div>
+        <div class="card-avatar" style="background:linear-gradient(135deg,#9c27b0,#673ab7)">💻</div>
         <div class="card-main">
           <div class="card-meta">
             <span class="card-time-badge">21:30 〜 23:00</span>
@@ -431,7 +493,7 @@ function jump(id,el){
 (function(){
   const now=new Date();
   const m=now.getHours()*60+now.getMinutes();
-  const sch=[{s:540,e:570},{s:600,e:630},{s:630,e:660},{s:660,e:690},{s:665,e:695},{s:720,e:750},{s:870,e:900},{s:1020,e:1080},{s:1290,e:1380}];
+  const sch=[{s:540,e:570},{s:600,e:630},{s:630,e:660},{s:660,e:690},{s:665,e:695},{s:720,e:750},{s:780,e:810},{s:810,e:840},{s:870,e:900},{s:1020,e:1080},{s:1290,e:1380}];
   document.querySelectorAll('.nav-item').forEach((el,i)=>{
     if(!sch[i])return;
     if(m>=sch[i].s&&m<sch[i].e){
